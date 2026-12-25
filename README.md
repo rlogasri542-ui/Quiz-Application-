@@ -82,4 +82,4 @@ After completing the quiz, the student's score, percentage and performance are d
 ## 10. Output Screenshots
 
 The following screenshots show the output of the Quiz Application.
-![Quiz Application Output](Screenshot_20261225-201309.jpg)
+![Quiz Application Output](Screenshot_20261225-201309.jpg Screenshot_20261225-201259.jpg)
